@@ -15,7 +15,7 @@ POST /oauth2/authorization/kakao
 GET /api/articles
 
 * 게시글 상세 조회(게시글, 댓글)
-GET /api/articles/${articleId}
+GET /api/articles/${id}
 
 * 해시태그 전용 검색
 GET /api/search-hashtag
@@ -24,15 +24,15 @@ GET /api/search-hashtag
 POST /api/articles
 
 * 게시글 수정
-PUT /api/articles/${articleId}
+PUT /api/articles/${id}
 
 * 게시글 삭제
-DELETE /api/articles/${articleId}
+DELETE /api/articles/${id}
 
 ## 댓글(2차 댓글)
 * 댓글 등록
 POST /api/comments
 
 * 댓글 삭제
-DELETE /api/comments/${commentId}
+DELETE /api/comments/${id}
 
