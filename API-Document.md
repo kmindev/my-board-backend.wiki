@@ -1,4 +1,4 @@
-# my-board-back API
+# my-board-backend API
 
 ## **회원 기능**
 ### **세션 기반 로그인**
