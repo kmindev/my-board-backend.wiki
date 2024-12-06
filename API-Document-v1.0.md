@@ -2,7 +2,7 @@
 
 ## **회원 기능**
 ### **세션 기반 로그인**
-- **Endpoint:** `POST /login`  
+- **Endpoint:** `POST /api/v1/auth/login`  
 - **Description:** 사용자 로그인.  
 - **Request Body:**  
   ```json
@@ -12,7 +12,7 @@
   }
 
 ### **로그아웃**
-- **Endpoint:** `POST /logout`  
+- **Endpoint:** `POST /api/v1/auth/logout`  
 - **Description:** 사용자 로그아웃.  
 
 ### **간편 로그인(kakao API)**
@@ -21,7 +21,7 @@
 
 ## **게시글 관리**
 ### **게시글 조회**
-- **Endpoint:** `GET /api/articles`  
+- **Endpoint:** `GET /api/v1/articles`  
 - **Description:** 게시글 목록 조회 (페이징, 정렬, 검색 가능).  
 - **Query Parameters:**
   - `page` (optional): 페이지 번호
@@ -31,17 +31,17 @@
   - `searchType` (optional): 검색타입
 
 ### **게시글 상세 조회**
-- **Endpoint:** `GET /api/articles/{id}`  
+- **Endpoint:** `GET /api/v1/articles/{id}`  
 - **Description:** 특정 게시글 및 댓글 상세 조회.
 
 ### **해시태그 검색**
-- **Endpoint:** `GET /api/search-hashtag`  
+- **Endpoint:** `GET /api/v1/search-hashtag`  
 - **Description:** 해시태그만으로 게시글 검색.  
 - **Query Parameters:**
   - `searchValue`: 검색할 해시태그
 
 ### **게시글 등록**
-- **Endpoint:** `POST /api/articles`  
+- **Endpoint:** `POST /api/v1/articles`  
 - **Description:** 새로운 게시글 작성.
 - **Requste Body:**
   ```json
@@ -51,7 +51,7 @@
   }
 
 ### **게시글 수정**
-- **Endpoint:** `PUT /api/articles/${id}`
+- **Endpoint:** `PUT /api/v1/articles/${id}`
 - **Description:** 게시글 수정.
 - **Requste Body:**
   ```json
@@ -61,13 +61,13 @@
   }
 
 ### **게시글 삭제**
-- **Endpoint:** `DELETE /api/articles/${id}`
+- **Endpoint:** `DELETE /api/v1/articles/${id}`
 - **Description:** 게시글 삭제.
 
 
 ## **댓글 관리(n차 댓글)**
 ### **댓글 등록**
-- **Endpoint:** `POST /api/comments`
+- **Endpoint:** `POST /api/v1/comments`
 - **Description:** 댓글 등록.
 - **Requste Body:**
   ```json
@@ -78,7 +78,7 @@
   }
 
 ### ***댓글 삭제***
-- **Endpoint:** `DELETE /api/comments/${id}`
+- **Endpoint:** `DELETE /api/v1/comments/${id}`
 - **Description:** 댓글 삭제.
 
 ## **공통 응답 형식**
