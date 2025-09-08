@@ -5,9 +5,9 @@
 - DTO(Request/Response)를 통해 데이터 전달
 
 주요 책임
-- Presentation Layer와 Domain Layer, Infrastructure Layer를 연결
-- 유스케이스 단위의 업무 흐름 조율
-- 요청 형식 검증
+- API 정의 및 요청/응답 처리
+- URL 접근 권한 체크 등 간단한 인증/인가
+- 간단한 요청 형식(NULL 체크, 데이터 타입) 검증
 
 ## 2️⃣ Application Layer (응용 계층) – Service / UseCase
 역할
